@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReelGenius AI | Create Amazing Reels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>🎬 ReelGenius <span>AI</span></h2>
+
+        <nav>
+            <a class="active" href="#">Dashboard</a>
+            <a href="#">Create Reel</a>
+            <a href="#">AI Script Writer</a>
+            <a href="#">My Projects</a>
+            <a href="#">Templates</a>
+            <a href="#">Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Powered by AI</p>
+            <small>Version 1.0</small>
+        </div>
+    </aside>
+
+    <main class="main">
+        <header>
+            <div>
+                <h1>Welcome to ReelGenius AI 👋</h1>
+                <p>Turn your ideas into amazing social media videos.</p>
+            </div>
+            <button onclick="createReel()">+ Create New Reel</button>
+        </header>
+
+        <section class="hero">
+            <div>
+                <h2>Your Ideas. Our AI. Amazing Reels.</h2>
+                <p>Create professional Instagram Reels, TikToks and YouTube Shorts in minutes.</p>
+                <button onclick="createReel()">Start Creating →</button>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>My Projects</h3>
+                <h2>0</h2>
+                <p>Your generated videos</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>AI Scripts</h3>
+                <h2>0</h2>
+                <p>Scripts created</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Video Credits</h3>
+                <h2>0</h2>
+                <p>Available credits</p>
+            </div>
+        </section>
+
+        <section class="create-section" id="create">
+            <h2>Create Your First Reel</h2>
+            <p>Describe the video you want AI to create.</p>
+
+            <textarea id="idea" placeholder="Example: Create a motivational Christian video about trusting God's timing..."></textarea>
+
+            <div class="controls">
+                <select id="duration">
+                    <option value="15">15 Seconds</option>
+                    <option value="30">30 Seconds</option>
+                    <option value="45">45 Seconds</option>
+                    <option value="60">60 Seconds</option>
+                </select>
+
+                <select id="style">
+                    <option value="Cinematic">Cinematic</option>
+                    <option value="Motivational">Motivational</option>
+                    <option value="Documentary">Documentary</option>
+                    <option value="Marketing">Marketing</option>
+                </select>
+
+                <select id="language">
+                    <option value="English">English</option>
+                    <option value="Kiswahili">Kiswahili</option>
+                </select>
+            </div>
+
+            <button onclick="generateScript()">Generate AI Script ✨</button>
+
+            <div id="result"></div>
+        </section>
+
+        <footer>
+            © 2026 ReelGenius AI. Create Without Limits.
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
